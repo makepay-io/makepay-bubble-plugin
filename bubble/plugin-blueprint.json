@@ -1,0 +1,66 @@
+{
+  "name": "MakePay",
+  "pluginApiVersion": 4,
+  "description": "Create MakePay payment links, open checkout, and verify signed payment webhooks from Bubble workflows.",
+  "settings": [
+    {
+      "name": "MakePay Key ID",
+      "private": true,
+      "type": "text"
+    },
+    {
+      "name": "MakePay Key Secret",
+      "private": true,
+      "type": "text"
+    },
+    {
+      "name": "MakePay Webhook Secret",
+      "private": true,
+      "type": "text"
+    },
+    {
+      "name": "MakePay Base URL",
+      "private": true,
+      "type": "text",
+      "default": "https://www.makecrypto.io"
+    }
+  ],
+  "actions": [
+    {
+      "name": "Create payment link",
+      "runtime": "server",
+      "file": "src/server-actions/create-payment-link.js"
+    },
+    {
+      "name": "Get payment link",
+      "runtime": "server",
+      "file": "src/server-actions/get-payment-link.js"
+    },
+    {
+      "name": "Create customer",
+      "runtime": "server",
+      "file": "src/server-actions/create-customer.js"
+    },
+    {
+      "name": "Create bookkeeping invoice",
+      "runtime": "server",
+      "file": "src/server-actions/create-bookkeeping-invoice.js"
+    },
+    {
+      "name": "Create invoice payment link",
+      "runtime": "server",
+      "file": "src/server-actions/create-invoice-payment-link.js"
+    },
+    {
+      "name": "Verify webhook signature",
+      "runtime": "server",
+      "file": "src/server-actions/verify-webhook-signature.js"
+    },
+    {
+      "name": "Open checkout",
+      "runtime": "client",
+      "file": "src/client-actions/open-checkout.js"
+    }
+  ]
+}
+

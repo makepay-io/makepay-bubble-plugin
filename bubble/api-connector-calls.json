@@ -1,0 +1,42 @@
+{
+  "apiName": "MakePay",
+  "authentication": "Private shared headers stored in Bubble server-side settings",
+  "baseUrl": "https://www.makecrypto.io",
+  "headers": [
+    {
+      "key": "X-MakeCrypto-Key-Id",
+      "private": true
+    },
+    {
+      "key": "X-MakeCrypto-Key-Secret",
+      "private": true
+    }
+  ],
+  "calls": [
+    {
+      "name": "Create payment link",
+      "useAs": "action",
+      "method": "POST",
+      "path": "/api/partner/v1/makepay/payment-links"
+    },
+    {
+      "name": "Get payment link",
+      "useAs": "data",
+      "method": "GET",
+      "path": "/api/partner/v1/makepay/payment-links/{uid}"
+    },
+    {
+      "name": "Create customer",
+      "useAs": "action",
+      "method": "POST",
+      "path": "/api/partner/v1/makepay/customers"
+    },
+    {
+      "name": "Create bookkeeping invoice",
+      "useAs": "action",
+      "method": "POST",
+      "path": "/api/partner/v1/makepay/bookkeeping/invoices"
+    }
+  ]
+}
+
